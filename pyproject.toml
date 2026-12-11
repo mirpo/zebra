@@ -1,0 +1,41 @@
+[project]
+name = "zebra"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi>=0.165.2",
+    "pydantic>=2.14.4",
+    "relate-db>=1.5.0",
+    "uvicorn>=0.56.0",
+]
+
+[dependency-groups]
+dev = [
+    "httpx2>=2.18.1",
+    "pytest>=9.2.0",
+    "ruff>=0.17.6",
+]
+
+[tool.ruff]
+line-length = 120
+
+[tool.ruff.lint]
+select = ["ALL"]
+ignore = [
+    "D203", "D213",
+    "COM812",
+    "CPY001",
+]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/*" = ["S101", "D103", "INP001"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["zebra"]

@@ -1,0 +1,7 @@
+.venv/
+.env
+models/*
+data/*
+!data/knowledge.rl
+!.gitkeep
+__pycache__/

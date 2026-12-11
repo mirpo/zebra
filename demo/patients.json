@@ -1,0 +1,148 @@
+[
+  {
+    "who": "child 12y",
+    "label": "Tall boy, 12, long fingers",
+    "disease": "OMIM:154700",
+    "story": "My 12-year-old son is very tall and thin, his fingers are really long, and the eye doctor says the lens in his eye has moved. His father and his older sister are very tall too, and his father had surgery for a widened aorta at 40.",
+    "present": {
+      "HP:0000098": "Tall stature",
+      "HP:0001166": "Arachnodactyly",
+      "HP:0001083": "Ectopia lentis"
+    },
+    "absent": {}
+  },
+  {
+    "who": "child 2y",
+    "label": "Toddler, chest infections",
+    "disease": "OMIM:219700",
+    "story": "Our 2-year-old keeps getting chest infections, she isn't gaining weight, her poos are greasy and smell awful, and her skin tastes salty.",
+    "present": {
+      "HP:0002205": "Recurrent respiratory infections",
+      "HP:0001508": "Failure to thrive",
+      "HP:0002570": "Steatorrhea",
+      "HP:0012236": "Elevated sweat chloride"
+    },
+    "absent": {}
+  },
+  {
+    "who": "adult 42y",
+    "label": "42, twitching and forgetting",
+    "disease": "OMIM:143100",
+    "story": "I'm 42. My hands and face twitch and jerk on their own, I've been depressed for a year, and I keep forgetting things. My dad had the same. My own gene test found an HTT expansion.",
+    "present": {
+      "HP:0002072": "Chorea",
+      "HP:0000716": "Depression",
+      "HP:0002354": "Memory impairment"
+    },
+    "absent": {}
+  },
+  {
+    "who": "child 3y",
+    "label": "Girl, 3, lost her words",
+    "disease": "OMIM:312750",
+    "story": "Around 18 months our daughter lost her few words, stopped using her hands and now just wrings them. Her head isn't growing and she holds her breath in spells. The gene test came back with a change in MECP2.",
+    "present": {
+      "HP:0002376": "Developmental regression",
+      "HP:0002371": "Loss of speech",
+      "HP:0012171": "Stereotypical hand wringing",
+      "HP:0005484": "Secondary microcephaly",
+      "HP:6000950": "Breath-holding spell"
+    },
+    "absent": {}
+  },
+  {
+    "who": "adult 28y",
+    "label": "28, stretchy skin, loose joints",
+    "disease": "OMIM:130000",
+    "story": "I'm 28. My skin stretches a lot, I bruise easily, cuts heal into thin wide scars, and my shoulders and knees pop out of place.",
+    "present": {
+      "HP:0000974": "Hyperextensible skin",
+      "HP:0000978": "Bruising susceptibility",
+      "HP:0001075": "Atrophic scars",
+      "HP:0001382": "Joint hypermobility",
+      "HP:0001373": "Joint dislocation"
+    },
+    "absent": {}
+  },
+  {
+    "who": "child 5y",
+    "label": "Boy, 5, always hungry",
+    "disease": "OMIM:176270",
+    "story": "He was floppy and fed badly as a newborn. Now he's 5, always hungry, obese and short, and his hands and feet are small.",
+    "present": {
+      "HP:0001319": "Neonatal hypotonia",
+      "HP:0008872": "Feeding difficulties in infancy",
+      "HP:0002591": "Polyphagia",
+      "HP:0001513": "Obesity",
+      "HP:0004322": "Short stature",
+      "HP:0200055": "Small hand",
+      "HP:0001773": "Short foot"
+    },
+    "absent": {}
+  },
+  {
+    "who": "adult 22y",
+    "label": "Man, 22, tremor and liver",
+    "disease": "OMIM:277900",
+    "story": "22-year-old man with a tremor, slurred speech and liver problems. There's a golden-brown ring around his iris and he has become irritable. No seizures.",
+    "present": {
+      "HP:0001337": "Tremor",
+      "HP:0001260": "Dysarthria",
+      "HP:0001394": "Cirrhosis",
+      "HP:0200032": "Kayser-Fleischer ring",
+      "HP:0000737": "Irritability"
+    },
+    "absent": {
+      "HP:0001250": "Seizure"
+    }
+  },
+  {
+    "who": "senior 67y",
+    "label": "67, numb feet, thick heart",
+    "disease": "OMIM:105210",
+    "story": "I'm 67. My feet have been numb and burning for years, both wrists have carpal tunnel, I get dizzy when I stand up, I swing between diarrhea and constipation, I've lost weight, and the cardiologist says my heart wall is thick.",
+    "present": {
+      "HP:0009830": "Peripheral neuropathy",
+      "HP:0012185": "Constrictive median neuropathy",
+      "HP:0001278": "Orthostatic hypotension",
+      "HP:0002014": "Diarrhea",
+      "HP:0002019": "Constipation",
+      "HP:0001824": "Weight loss",
+      "HP:0001639": "Hypertrophic cardiomyopathy"
+    },
+    "absent": {}
+  },
+  {
+    "who": "senior 61y",
+    "label": "61, migraines and strokes",
+    "disease": "OMIM:125310",
+    "story": "I'm 61 and I've had migraines with aura since my thirties. In the last two years I had two small strokes, my thinking has slowed and I don't care about things anymore. My mother had the same. My blood pressure is normal.",
+    "present": {
+      "HP:0002077": "Migraine with aura",
+      "HP:0002140": "Ischemic stroke",
+      "HP:0100543": "Cognitive impairment",
+      "HP:0000741": "Apathy"
+    },
+    "absent": {
+      "HP:0000822": "Hypertension"
+    }
+  },
+  {
+    "who": "child 4y",
+    "label": "Girl, 4, happy, no words",
+    "disease": "OMIM:105830",
+    "story": "Our 4-year-old is always happy and laughs a lot, but she says no words. She walks stiff-legged and jerky, has seizures, her head is small, she sleeps badly and she is fascinated by water. She isn't overweight and her hearing is fine.",
+    "present": {
+      "HP:0040082": "Happy demeanor",
+      "HP:0001344": "Absent speech",
+      "HP:0001251": "Ataxia",
+      "HP:0001250": "Seizure",
+      "HP:0000252": "Microcephaly",
+      "HP:0002360": "Sleep disturbance"
+    },
+    "absent": {
+      "HP:0001513": "Obesity",
+      "HP:0000365": "Hearing impairment"
+    }
+  }
+]
